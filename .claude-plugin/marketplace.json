@@ -1,0 +1,17 @@
+{
+  "name": "tro-ly-cuoc-hop",
+  "owner": {
+    "name": "Sự AI",
+    "url": "https://suai.vn"
+  },
+  "metadata": {
+    "description": "Plugin Trợ lý cuộc họp của Sự AI"
+  },
+  "plugins": [
+    {
+      "name": "tro-ly-cuoc-hop",
+      "source": "./",
+      "description": "Chuyển ghi âm cuộc họp thành văn bản có phân biệt người nói và tóm tắt vấn đề chính, dùng ElevenLabs."
+    }
+  ]
+}

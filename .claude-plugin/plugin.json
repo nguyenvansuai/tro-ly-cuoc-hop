@@ -1,0 +1,12 @@
+{
+  "name": "tro-ly-cuoc-hop",
+  "version": "0.1.0",
+  "description": "Trợ lý cuộc họp: chuyển file ghi âm thành văn bản có phân biệt người nói bằng ElevenLabs, rồi tóm tắt vấn đề chính, quyết định và việc cần làm.",
+  "author": {
+    "name": "Sự AI",
+    "url": "https://suai.vn"
+  },
+  "homepage": "https://github.com/nguyenvansuai/tro-ly-cuoc-hop",
+  "repository": "https://github.com/nguyenvansuai/tro-ly-cuoc-hop",
+  "keywords": ["cuộc họp", "ghi âm", "tóm tắt", "biên bản", "elevenlabs", "speech-to-text"]
+}
